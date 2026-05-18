@@ -1,0 +1,14 @@
+[project]
+name = "ai-video-editor"
+version = "0.2.0"
+description = "AI-powered video editor that detects stutters, pauses, and loading screens using Gemini AI"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "google-genai>=1.0.0",
+    "python-dotenv>=1.0.1",
+    "streamlit>=1.28.1",
+    "fastapi>=0.100.0",
+    "python-multipart>=0.0.6",
+    "uvicorn>=0.22.0",
+]

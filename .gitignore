@@ -1,0 +1,35 @@
+# Environment
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# Video files
+input_videos/
+output_videos/
+streamlit_input/
+streamlit_output/
+streamlit_logs/
+temp_videos/
+logs/
+*.mp4
+*.mov
+*.avi
+*.mkv
+
+# Generated files
+command_*.txt
+error_log_*.txt
+execution_log_*.txt
+analysis_*.json
+raw_response_*.txt
+
+# IDE
+.vscode/
+.idea/
